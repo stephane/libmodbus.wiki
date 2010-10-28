@@ -1,0 +1,19 @@
+This wiki intend to be a draft to talk about plans and user documentation. If some parts of the wiki are useful, there will linked from libmodbus.org.
+
+3.0 Roadmap Draft
+==============
+
+The current development releases of libmodbus are numbered 2.9.X and the missing goals to reach the 3.0 milestone are:
+
+* IPv6 (http://github.com/octo/libmodbus/commits/ff/ipv6)
+* test float format (https://answers.launchpad.net/libmodbus/+question/72329, https://answers.launchpad.net/libmodbus/+question/80909)
+* check win32 and \*BSD
+* update the RPM and DEB packages (for Fedora and Ubuntu at least) 
+
+Call for Testers
+===========
+
+If you intend to test libmodbus before each release for a specific platform or device, please add your name to the list:
+
+* <stephane.raimbault@gmail.com>, Linux TCP/IP and USB serial
+* 
