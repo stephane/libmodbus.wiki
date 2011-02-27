@@ -9,3 +9,7 @@ The current development releases of libmodbus are numbered 2.9.X and the missing
 * check win32 and \*BSD
 
 libmodbus supports many platforms and backend so we always need testers, please refer to [[Call for Testers]] page.
+
+== 3.2 release
+
+* merge RTAI branch https://github.com/clecol/libmodbus
