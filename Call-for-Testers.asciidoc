@@ -4,6 +4,7 @@ We really need testers because the libmodbus supports many platforms and backend
 If you intend to test libmodbus, please add your name to the list:
 
 * <stephane.raimbault@gmail.com>, Linux TCP/IP (IPv4 and PI) and USB serial
+* <pgsellmann@portner-elektronik.at>, AT91SAM9G20 (IP and RTU) Linux 2.6.38-rc
 * __add you name here__
 
 == How to Test
