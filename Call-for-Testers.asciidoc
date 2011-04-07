@@ -5,7 +5,7 @@ If you intend to test libmodbus, please add your name to the list:
 
 * <stephane.raimbault@gmail.com>, Linux TCP/IP (IPv4 and PI) and USB serial
 * <pgsellmann@portner-elektronik.at>, AT91SAM9G20 (IP and RTU) Linux 2.6.38-rc
-* __add you name here__
+* <jblecanard@gmail.com>, Windows XP Pro 32 bits, MinGW/GCC (see Issue #9). I just ran unit tests to help someone.
 
 == How to Test
 
