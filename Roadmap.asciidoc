@@ -1,10 +1,5 @@
 = Roadmap
 
-== 3.0 release
-
-The current development releases of libmodbus are numbered 2.9.X, all features of the 3.0 are merged, we need
-help to test the library on your platform/backend. Please refer to [[Call for Testers]] page.
-
 == 3.2 release
 
 * merge RTAI branch https://github.com/clecol/libmodbus
