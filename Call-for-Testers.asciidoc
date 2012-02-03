@@ -7,6 +7,7 @@ If you intend to test libmodbus, please add your name to the list:
 * <pgsellmann@portner-elektronik.at>, AT91SAM9G20 (IP and RTU) Linux 2.6.38-rc
 * <jblecanard@gmail.com>, Windows XP Pro 32 bits, MinGW/GCC (see Issue #9). I just ran unit tests to help someone.
 * <alexs@quietrevolution.co.uk>, Debian GNU/Linux. RTU. Mini ITX w/ PCI and USB Serial + ARM
+* <n.a.balandin@gmail.com>, LynxOS 4.2, LynxOS 5.0. TCP/IPv4 tests
 
 == How to Test
 
