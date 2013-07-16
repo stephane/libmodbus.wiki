@@ -9,6 +9,8 @@ If you intend to test libmodbus, please add your name to the list:
 * <alexs@quietrevolution.co.uk>, Debian GNU/Linux. RTU. Mini ITX w/ PCI and USB Serial + ARM
 * <n.a.balandin@gmail.com>, LynxOS 4.2, LynxOS 5.0. TCP/IPv4 tests on x86 and MVME5500
 * <the.rezistor@gmail.com>, ARM Linux (AT91SAM9G20 (IPv4 + RTU) Linux 2.6.36-rc6 libmodbus compiled using BusyBox 1.19.4
+<celio@softenge.com.br>, ARM v7 Linux (BeagleBone Black) (IPv4) Linux 2.8.6 libmodbus 3.1 compiled using gcc.
+Tested with a Modbus OPC Server and tests examples.
 
 == How to Test
 
