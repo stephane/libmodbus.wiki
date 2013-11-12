@@ -10,7 +10,7 @@ If you intend to test libmodbus, please add your name to the list:
 * <n.a.balandin@gmail.com>, LynxOS 4.2, LynxOS 5.0. TCP/IPv4 tests on x86 and MVME5500
 * <the.rezistor@gmail.com>, ARM Linux (AT91SAM9G20 (IPv4 + RTU) Linux 2.6.36-rc6 libmodbus compiled using BusyBox 1.19.4
 * <celio@softenge.com.br>, ARM v7 Linux (BeagleBone Black) (IPv4) Linux 2.8.6 libmodbus 3.1 compiled using gcc. Tested with a Modbus OPC Server and tests examples.
-* <github.com@airtune.info>, ARM v7 Linux (BeagleBone Black) with last Angstrom + Raspberry PI on Raspban. tested BBB with a Master running Mango from Serotonine. Working on Pi implementation. I have a working Modbus on RS485 too (Active Home Automation network) but haven't tested libmodbus on it (lack of 3.3v RS485 IC ...).
+* <nikorun@airtune.info>, ARM v7 Linux (BeagleBone Black) with last Angstrom + Raspberry PI on Raspban. tested BBB with a Master running Mango from Serotonine. Working on Pi implementation. I have a working Modbus on RS485 too (Active Home Automation network) but haven't tested libmodbus on it (lack of 3.3v RS485 IC ...).
 
 == How to Test
 
