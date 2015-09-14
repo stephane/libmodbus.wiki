@@ -1,22 +1,22 @@
 Raspberry Pi has gained popularity in recent days and a lot of enthusiasts / hobbyist would like to implement libmodbus on RPi to host a modbus master / slave. Here is "how to install libmodbus" guide on RPi (Raspbian).
 
-1. Installing dependancies.
+1) Installing dependancies.
 
 sudo apt-get install -y autoconf libtool 
 
-2. Clone libmodbus master branch by,
+2) Clone libmodbus master branch by,
 
 git clone https://github.com/stephane/libmodbus/
 
-3. Enter the directory.
+3) Enter the directory.
 
 cd libmodbus
 
-4. ./autogen.sh && ./configure --prefix=/usr && make && sudo make install
+4) ./autogen.sh && ./configure --prefix=/usr && make && sudo make install
 
-5. To test the libmodbus, try examples under tests folder.
+5) To test the libmodbus, try examples under tests folder.
 
-To compile code, use, `gcc -o filename filename.c `pkg-config --libs --cflags libmodbus`
+To compile code, use, "gcc -o filename filename.c `pkg-config --libs --cflags libmodbus`"
 
 Additional notes :
 
