@@ -16,7 +16,7 @@ cd libmodbus
 
 5) To test the libmodbus, try examples under tests folder.
 
-To compile code, use, "gcc -o filename filename.c ``pkg-config --libs --cflags libmodbus``"
+To compile code, use, "gcc -o filename filename.c `pkg-config --libs --cflags libmodbus`"
 
 Additional notes :
 
