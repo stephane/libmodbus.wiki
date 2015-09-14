@@ -11,6 +11,7 @@ If you intend to test libmodbus, please add your name to the list:
 * <the.rezistor@gmail.com>, ARM Linux (AT91SAM9G20 (IPv4 + RTU) Linux 2.6.36-rc6 libmodbus compiled using BusyBox 1.19.4
 * <celio@softenge.com.br>, ARM v7 Linux (BeagleBone Black) (IPv4) Linux 2.8.6 libmodbus 3.1 compiled using gcc. Tested with a Modbus OPC Server and tests examples.
 * <nikorun 'at' airtune.info>, ARM v7 Linux (BeagleBone Black) with last Angstrom + Raspberry PI on Raspbian. tested BBB with a TCP Modbus Master running Mango from Serotonine. Working on Pi implementation. I also have a working Modbus on RS485 too (Active Home Automation network) but haven't tested libmodbus on it (lack of 3.3v RS485 IC ...).
+* <dhruv.m.vyas@gmail.com>, Raspberry Pi model A,A+,B,B+, 2 running Raspbian or any other linux based OSes. Successfully tested libmodbus on RS485 devices which makes use of UART to RS 485 chips such as 3485 or 75176.
 
 == How to Test
 
