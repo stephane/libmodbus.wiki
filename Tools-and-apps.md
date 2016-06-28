@@ -8,3 +8,5 @@ http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=src/hal/user_comps/vfs11_vfd;
 * uC_Modbus - A port of libmodbus for microcontrollers: https://github.com/kmtaylor/uC_Modbus
 
 * modbus_pd - A modbus external for Pure Data: https://github.com/kmtaylor/modbus_pd
+
+* EDGE - An advanced data logger and controller: http://tangerino.me and https://wimd.io
