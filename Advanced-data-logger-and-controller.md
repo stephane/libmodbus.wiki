@@ -1,1 +1,0 @@
-An advanced data logger and controller for Linux boxes at http://tangerino.me
