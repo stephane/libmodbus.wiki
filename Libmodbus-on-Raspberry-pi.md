@@ -16,7 +16,7 @@ Raspberry Pi has gained popularity in recent days and a lot of enthusiasts / hob
 
 **5) To test the libmodbus, try examples under tests folder.**
 
-To compile code, use, gcc -o filename filename.c `pkg-config –libs –cflags lidmodbus`
+To compile code, use `gcc $(pkg-config --libs --cflags libmodbus) filename.c -o filename`
 
 **Additional notes :**
 
