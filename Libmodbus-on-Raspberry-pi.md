@@ -12,7 +12,7 @@ Raspberry Pi has gained popularity in recent days and a lot of enthusiasts / hob
 
 `cd libmodbus`
 
-**4) `./autogen.sh && ./configure –prefix=/usr && make && sudo make install`**
+**4) `./autogen.sh && ./configure --prefix=/usr && make && sudo make install`**
 
 **5) To test the libmodbus, try examples under tests folder.**
 
