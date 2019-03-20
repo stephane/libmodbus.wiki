@@ -6,8 +6,8 @@ To connect with modbus using Beaglebone RS485 cape (https://elinux.org/RS485_Cap
 
 Those two commits allow modbus communication using RS485 cape.
 
-* https://github.com/hmis/libmodbus/commit/33f2365fb7a6bc9ff46d0214244f590b797152bf
-* https://github.com/hmis/libmodbus/commit/53c183b0db23e61fbf5bcc122cd40adcae9d4294
+* https://github.com/stephane/libmodbus/commit/33f2365fb7a6bc9ff46d0214244f590b797152bf
+* https://github.com/stephane/libmodbus/commit/53c183b0db23e61fbf5bcc122cd40adcae9d4294
 
 To talk about:
 * https://github.com/stephane/libmodbus/pull/139
