@@ -1,4 +1,4 @@
-Visual Studio 2008 Express method:
+## Visual Studio 2008 Express method:
 
 Steps to built Win32 version of Libmodbus:
 0. Get Visual Studio 2008 from http://winfuture.de/downloadvorschalt,2088.html (iso) and mount it or burn it + install!
@@ -11,5 +11,5 @@ Steps to built Win32 version of Libmodbus:
 8. now it should be built and you got two files: modbus.lib; modbus.dll
 9. run a test program in test folder.
 
-Ready to use dll:
+## Ready to use dll:
 https://drive.google.com/file/d/1uziMsiYTOsz_k3_wNsMiDr3y1vjwqwmV
