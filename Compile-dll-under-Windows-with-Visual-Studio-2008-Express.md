@@ -10,3 +10,6 @@ Steps to built Win32 version of Libmodbus:
 6. extract it to D:\include\msvc_std\ OR adjust the path in vs2008 project properties->C/C++->Allgemein-> Includeverzeichnisse!! 
 8. now it should be built and you got two files: modbus.lib; modbus.dll
 9. run a test program in test folder.
+
+Ready to use dll:
+https://drive.google.com/file/d/1uziMsiYTOsz_k3_wNsMiDr3y1vjwqwmV
