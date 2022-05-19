@@ -20,7 +20,7 @@ To compile code, use `gcc filename.c -o filename $(pkg-config --libs --cflags li
 
 **Additional notes :**
 
-If you’re using linux distros (other than debian based), such as Arch Linux or PiDora, you must use relevant package manger options in step #1. (like pacman or yum)
+If you’re using linux distros (other than debian based), such as Arch Linux or PiDora, you must use relevant package manager options in step #1. (like pacman or yum)
 
 In order to use native RPi serial port for RTU mode, you MUST disable serial console by using sudo raspi-config as it conflicts with modes RTU communication.
 
