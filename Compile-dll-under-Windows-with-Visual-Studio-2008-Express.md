@@ -12,5 +12,5 @@ Steps to built Win32 version of Libmodbus:
 9. run a test program in test folder.
 
 ## Ready to use dll:
-https://drive.google.com/file/d/1KFg-7l3qTtTiPUQOrOSgczEcQ9RBK4-g (v3.1.10)
-https://drive.google.com/file/d/1uziMsiYTOsz_k3_wNsMiDr3y1vjwqwmV (v3.1.6)
+[libmodbus_win32_v3.1.10.zip](https://github.com/stephane/libmodbus/files/11597651/libmodbus_win32_v3.1.10.zip)
+[libmodbus_win32_v3.1.6.zip](https://github.com/stephane/libmodbus/files/11597676/libmodbus_win32_v3.1.6.zip)
