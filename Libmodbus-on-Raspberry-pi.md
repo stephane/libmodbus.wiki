@@ -33,4 +33,7 @@ If you’re using UART to RS485 chip like 75176 or anything similar, you would l
 1. While using RPi native UART (`/dev/ttyAMA0`), RPi sometimes tends to append a null byte once port has been opened and it may result into invalid reply. (As per this issue link : https://github.com/stephane/libmodbus/issues/302). 
 
 You may want to use `modbus_flush(ctx)` after `modbus_connect` call just to ensure that byte is flushed. If problem persists, you may try OP's mothod of modifying `modbus-rtu.c` and recompile to make it effective.
- 
+
+## Related PR not merged
+
+1. Using `/sys/class/gpio/`: https://github.com/stephane/libmodbus/pull/439/commits/7f7a5c4e82992ca737bdfa1af3cfb3bd7c5f42e6
