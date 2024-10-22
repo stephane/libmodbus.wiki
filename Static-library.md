@@ -1,0 +1,1 @@
+`./configure --with-pic --enable-static --enable-shared=no`
